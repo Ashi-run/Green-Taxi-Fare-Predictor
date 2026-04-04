@@ -1,3 +1,6 @@
+import matplotlib
+matplotlib.use('Agg')  # Use non-interactive backend for Streamlit Cloud
+
 import streamlit as st
 import pandas as pd
 import numpy as np
